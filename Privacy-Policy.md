@@ -4,7 +4,15 @@ This privacy policy has been compiled to better serve those who are concerned wi
 
 ## What personal information do we collect from the people that visit our blog, website or app?
 
-We do not collect information from users of our application or other details to help you with your experience.
+We do not collect any information from the users of our application.
+
+## How do we use personal information
+
+As we do not collect any personal information from the users of our application there is no subject to use in terms of personal information.
+
+## How we protect personal information
+
+As we do not collect any personal information from the users of our application there is no subject to protect in terms of personal information.
 
 ## Third-party links
 
