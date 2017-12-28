@@ -23,7 +23,7 @@ We never collect any PII during working of our application. However, we use In-A
 
 Google's advertising requirements can be summed up by Google's Advertising Principles. They are put in place to provide a positive experience for users. https://support.google.com/adwordspolicy/answer/1316548?hl=en 
 
-We have not enabled Google AdSense on our site but we may do so in the future.
+We have not enabled Google AdSense on our application but we may do so in the future.
 
 # You will be notified of any Privacy Policy changes on our Privacy Policy Page within 7 business days.
 
